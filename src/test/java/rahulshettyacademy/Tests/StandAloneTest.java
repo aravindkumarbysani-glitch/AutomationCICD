@@ -18,6 +18,7 @@ public class StandAloneTest {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
+		// added a components
 		String productName = "ZARA COAT 3";
 		WebDriver driver=new ChromeDriver();
 		driver.manage().window().maximize();
